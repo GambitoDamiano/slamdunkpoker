@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Slam Dunk Poker</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="favicon-64.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="SD Poker">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="theme-color" content="#141414">
+<style>
+  html,body{margin:0;height:100%;background:#fbfaf6;overflow:hidden}
+  iframe{position:fixed;inset:0;width:100%;height:100%;border:0}
+  #ld{position:fixed;inset:0;display:grid;place-items:center;font:20px sans-serif;color:#141414}
+  #ld img{width:120px;animation:b .7s ease-in-out infinite alternate}
+  @keyframes b{to{transform:translateY(-10px) rotate(6deg)}}
+</style>
+</head>
+<body>
+<div id="ld"><img src="icon-192.png" alt=""></div>
+<!-- URL /exec del despliegue de Apps Script (la de siempre; ver app/DEPLOY.md) -->
+<iframe id="app" src="https://script.google.com/macros/s/AKfycbzTzpHcCRvjFJiqUY9PF2zjTSkloXxBR2SC8KZX3PfnT44qy6b57amNPQxmRBVhw8OF/exec"
+  allow="clipboard-write" onload="document.getElementById('ld').remove()"></iframe>
+</body>
+</html>
