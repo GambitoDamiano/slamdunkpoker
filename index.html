@@ -25,5 +25,6 @@
 <!-- URL /exec del despliegue de Apps Script (la de siempre; ver app/DEPLOY.md) -->
 <iframe id="app" src="https://script.google.com/macros/s/AKfycbzTzpHcCRvjFJiqUY9PF2zjTSkloXxBR2SC8KZX3PfnT44qy6b57amNPQxmRBVhw8OF/exec"
   allow="clipboard-write" onload="document.getElementById('ld').remove()"></iframe>
+<script>if("serviceWorker" in navigator)addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){})})</script>
 </body>
 </html>
